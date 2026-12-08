@@ -7,13 +7,13 @@ session_start();
  * Replace the values below with the MySQL details from your hosting dashboard.
  * Do not use localhost/root/blank password on public hosting.
  */
-define('DB_HOST', 'YOUR_MYSQL_HOST');
-define('DB_NAME', 'YOUR_DATABASE_NAME');
-define('DB_USER', 'YOUR_DATABASE_USERNAME');
+define('DB_HOST', 'sql110.infinityfree.com');
+define('DB_NAME', 'if0_43643032_qcheck');
+define('DB_USER', 'if0_43643032');
 define('DB_PASS', 'YOUR_DATABASE_PASSWORD');
 
 // Replace with your actual public website URL. No trailing slash.
-define('APP_URL', 'https://YOUR-SITE-DOMAIN');
+define('APP_URL', 'https://qcheckprototype.wuaze.com');
 
 try {
     $pdo = new PDO(
